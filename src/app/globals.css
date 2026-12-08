@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #000000;
+  --bg-surface: #121212;
+  --bg-surface-hover: #181818;
+  --crimson: #700c18;
+  --crimson-bright: #a31626;
+  --orange-start: #ff5900;
+  --orange-end: #ff5e2b;
+  --text-primary: #ffffff;
+  --text-neutral: #d6d6d6;
+  --text-muted: #858585;
+  --text-dim: #4f5052;
+  --border-hairline: rgba(255, 255, 255, 0.1);
+  --border-bracket: rgba(255, 255, 255, 0.35);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle 1px architectural grid lines */
+.architectural-grid {
+  background-image: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+/* Editorial silver-to-grey wordmark gradient */
+.wordmark-silver {
+  background: linear-gradient(180deg, #ffffff 0%, #d6d6d6 55%, #666666 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Warm orange-coral footer wordmark gradient */
+.wordmark-orange {
+  background: linear-gradient(180deg, #ff5e2b 0%, #ff5900 58%, #8f2200 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Dotted hairline rule */
+.hairline-dot {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hairline-dot::after {
+  content: "";
+  display: inline-block;
+  width: 48px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Blur-to-sharp reveal transition */
+.blur-reveal {
+  transition:
+    filter 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.blur-reveal-hidden {
+  filter: blur(8px);
+  opacity: 0.35;
+  transform: translateY(10px);
+}
+
+.blur-reveal-visible {
+  filter: blur(0px);
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2b2b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5900;
+}
