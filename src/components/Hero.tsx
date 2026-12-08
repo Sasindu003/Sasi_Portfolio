@@ -11,7 +11,7 @@ export function Hero() {
       {/* Right-aligned crimson-lit editorial visual (swap /images/hero-crimson.svg with your own photo anytime) */}
       <div className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[62%]">
         <img
-          src="/images/hero-crimson.svg"
+          src="images/hero-crimson.svg"
           alt="Crimson-lit editorial silhouette visual"
           className="h-full w-full object-cover object-center opacity-90"
         />

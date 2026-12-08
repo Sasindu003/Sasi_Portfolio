@@ -124,7 +124,7 @@ export function Navbar() {
             {/* Right Crimson Studio Panel */}
             <div className="relative hidden lg:flex lg:col-span-5 flex-col justify-end overflow-hidden bg-black p-12">
               <img
-                src="/images/hero-crimson.svg"
+                src="images/hero-crimson.svg"
                 alt="Editorial crimson light visual"
                 className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-80"
               />
