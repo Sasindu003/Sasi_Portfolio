@@ -39,14 +39,15 @@ export default function RootLayout({
     >
       <body className="bg-black text-white antialiased selection:bg-[#ff5900] selection:text-black">
         <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-WGN9LZJN"
+          src="https://www.googletagmanager.com/gtag/js?id=G-GN0Y5VJXDN"
           strategy="afterInteractive"
         />
-        <Script id="google-tag-manager" strategy="afterInteractive">
+        <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
+            gtag('config', 'G-GN0Y5VJXDN');
           `}
         </Script>
         {children}
