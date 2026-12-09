@@ -36,22 +36,6 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
-      <head>
-        <script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-WGN9LZJN"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-GN0Y5VJXDN');
-            `,
-          }}
-        />
-      </head>
       <body className="bg-black text-white antialiased selection:bg-[#ff5900] selection:text-black">
         {children}
       </body>
