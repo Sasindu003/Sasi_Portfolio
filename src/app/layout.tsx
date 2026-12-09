@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -37,19 +36,23 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="bg-black text-white antialiased selection:bg-[#ff5900] selection:text-black">
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-GN0Y5VJXDN"
-          strategy="afterInteractive"
+      <head>
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WGN9LZJN"
         />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-GN0Y5VJXDN');
-          `}
-        </Script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-GN0Y5VJXDN');
+            `,
+          }}
+        />
+      </head>
+      <body className="bg-black text-white antialiased selection:bg-[#ff5900] selection:text-black">
         {children}
       </body>
     </html>
