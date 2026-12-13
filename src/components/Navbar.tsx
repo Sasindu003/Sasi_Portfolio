@@ -8,10 +8,11 @@ const NAV_LINKS = [
   { index: "01", label: "Home", href: "#top" },
   { index: "02", label: "Work", href: "#work" },
   { index: "03", label: "Capabilities", href: "#services" },
-  { index: "04", label: "Recognition", href: "#recognition" },
-  { index: "05", label: "Process", href: "#process" },
-  { index: "06", label: "FAQs", href: "#faqs" },
-  { index: "07", label: "Contact", href: "#contact" },
+  { index: "04", label: "Experience & Awards", href: "#recognition" },
+  { index: "05", label: "Certifications & Workshops", href: "#certifications" },
+  { index: "06", label: "Process", href: "#process" },
+  { index: "07", label: "FAQs", href: "#faqs" },
+  { index: "08", label: "Contact", href: "#contact" },
 ];
 
 export function Navbar() {

@@ -96,7 +96,15 @@ export function ContactCtaFooter() {
                   href="#recognition"
                   className="hover:text-[#ff5900] transition-colors"
                 >
-                  Recognition
+                  Experience &amp; Awards
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#certifications"
+                  className="hover:text-[#ff5900] transition-colors"
+                >
+                  Certifications &amp; Workshops
                 </a>
               </li>
               <li>

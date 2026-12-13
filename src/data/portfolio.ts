@@ -21,12 +21,28 @@ export interface ServiceItem {
   tools: string[];
 }
 
-export interface RecognitionItem {
+export interface ExperienceHighlight {
+  index: string;
+  role: string;
+  organization: string;
+  period: string;
+  mode: string;
+  highlights: string[];
+}
+
+export interface AwardHighlight {
+  index: string;
+  title: string;
+  distinction: string;
+  category: string;
+  description: string;
+}
+
+export interface CertificationItem {
   index: string;
   title: string;
   issuer: string;
-  year: string;
-  category: string;
+  category: "Certification" | "Workshop";
 }
 
 export interface ProcessStep {
@@ -301,41 +317,78 @@ export const SERVICES: ServiceItem[] = [
   },
 ];
 
-export const RECOGNITIONS: RecognitionItem[] = [
+export const EXPERIENCE_HIGHLIGHT: ExperienceHighlight = {
+  index: "01",
+  role: "Research Assistant",
+  organization: "Kantar",
+  period: "2025 – Present",
+  mode: "Part-time · On-site",
+  highlights: [
+    "Collect, validate, and audit quantitative and qualitative research datasets, keeping records accurate for client reporting.",
+    "Flag data anomalies, organize structured records, and coordinate with on-site teams to meet project deadlines.",
+  ],
+};
+
+export const AWARD_HIGHLIGHT: AwardHighlight = {
+  index: "02",
+  title: "The Duke of Edinburgh's International Award",
+  distinction: "Gold & Silver Awardee",
+  category: "Leadership",
+  description:
+    "Recognized at both Gold and Silver levels for sustained community service, leadership, resilience, and personal development.",
+};
+
+export const UOM_CERTIFICATIONS: CertificationItem[] = [
   {
     index: "01",
-    title: "Research Assistant (Part-Time · On-Site)",
-    issuer: "Kantar — Quantitative & Qualitative Dataset Auditing",
-    year: "2025 – Present",
-    category: "Experience",
+    title: "Introduction to Software Quality Assurance",
+    issuer: "University of Moratuwa (CODL)",
+    category: "Certification",
   },
   {
     index: "02",
-    title: "Gold & Silver Awardee",
-    issuer: "The Duke of Edinburgh's International Award",
-    year: "Leadership",
-    category: "Award",
+    title: "Agile Project Management in ICT Projects",
+    issuer: "University of Moratuwa (CODL)",
+    category: "Certification",
   },
   {
     index: "03",
-    title: "SQA, Agile & Project Management Certifications",
-    issuer: "University of Moratuwa (CODL) — 4 Completed Modules",
-    year: "Certified",
-    category: "Academic",
+    title: "Foundations of Project Management",
+    issuer: "University of Moratuwa (CODL)",
+    category: "Certification",
   },
   {
     index: "04",
-    title: "Industrial Cybersecurity Essentials",
-    issuer: "Cisco Networking Academy & Sri Lanka Youth",
-    year: "Certified",
-    category: "Security",
+    title: "Project Scope and Schedule Management",
+    issuer: "University of Moratuwa (CODL)",
+    category: "Certification",
   },
+];
+
+export const OTHER_CERTIFICATIONS_AND_WORKSHOPS: CertificationItem[] = [
   {
     index: "05",
-    title: "DevOps & Flutter Technical Workshops",
-    issuer: "MS Club of SLIIT × Sysco LABS · C Clarke Institute",
-    year: "Workshop",
-    category: "Community",
+    title: "Industrial Cybersecurity Essentials",
+    issuer: "Cisco",
+    category: "Certification",
+  },
+  {
+    index: "06",
+    title: "Introduction to Cybersecurity",
+    issuer: "Sri Lanka Youth, Maharagama",
+    category: "Certification",
+  },
+  {
+    index: "07",
+    title: "Introduction to DevOps",
+    issuer: "MS Club of SLIIT & Sysco LABS",
+    category: "Workshop",
+  },
+  {
+    index: "08",
+    title: "Flutter Hands-On Workshop",
+    issuer: "C Clarke International Institute of Digital Sciences",
+    category: "Workshop",
   },
 ];
 
